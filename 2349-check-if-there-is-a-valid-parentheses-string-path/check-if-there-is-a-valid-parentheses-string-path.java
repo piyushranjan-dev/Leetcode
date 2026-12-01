@@ -18,7 +18,7 @@ class Solution {
             c--;
         }
         if(c<0) return false;
-        if(c>m-1-i+n-1-j) return false;
+        // if(c>m-1-i+n-1-j) return false;
         if(i==m-1&&j==n-1) return c==0;
         if(dp[i][j][c]!=null){
             return dp[i][j][c];
