@@ -1,8 +1,8 @@
 class Solution {
     public int[][] updateMatrix(int[][] mat) {
-        if(mat.length==0||mat[0].length==0){
-            return new int[0][0];
-        }
+        // if(mat.length==0||mat[0].length==0){
+        //     return new int[0][0];
+        // }
         int m=mat.length;
         int n=mat[0].length;
         int[][] ans=new int[m][n];
@@ -18,12 +18,11 @@ class Solution {
                 }
             }
         }
-        int[][] t={
-            {-1,0},
-            {0,-1},
-            {1,0},
-            {0,1}
-        };
+        int[][] t=new int[4][2];
+        t[0][0]=-1;
+        t[1][1]=1;
+        t[2][0]=1;
+        t[3][1]=-1;
         while(!q.isEmpty()){
             int[] temp=q.poll();
             for(int[] x:t){
