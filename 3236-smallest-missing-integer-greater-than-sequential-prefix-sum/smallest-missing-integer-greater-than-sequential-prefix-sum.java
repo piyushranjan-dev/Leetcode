@@ -8,18 +8,17 @@ class Solution {
                 break;
             }
         }
-        Arrays.sort(nums);
-        for(int i=0;i<nums.length;i++){
-            if(sum==nums[i]) sum++;
+        while(contains(nums,sum)){
+            sum++;
         }
         return sum;
     }
-    // private boolean contains(int[] nums,int target){
-    //     for(int i:nums){
-    //         if(i==target){
-    //             return true;
-    //         }
-    //     }
-    //     return false;
-    // }
+    boolean contains(int[] nums,int target){
+        for(int i:nums){
+            if(i==target){
+                return true;
+            }
+        }
+        return false;
+    }
 }
