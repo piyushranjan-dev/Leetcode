@@ -1,7 +1,7 @@
 class Solution {
     public int coinChange(int[] coins, int amount) {
         Integer[][] dp=new Integer[coins.length+1][amount+1];
-     
+     Arrays.sort(coins);
         int ans=helper(dp,amount,coins.length-1,coins);
          if(ans==Integer.MAX_VALUE) return -1;
          else return ans;
