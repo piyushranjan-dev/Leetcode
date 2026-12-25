@@ -1,8 +1,8 @@
 class Solution {
     int[] dp;
     public int maxProfit(int[] prices) {
-        int n = prices.length;
-        dp = new int[n];
+        int n=prices.length;
+        dp=new int[n];
         Arrays.fill(dp,-1);
         return helper(prices,n,0);
     }
@@ -16,9 +16,8 @@ class Solution {
         int nt=helper(prices,n,i+1);
         int take=0;
         for (int j=i+1;j<n;j++){
-            int profit=prices[j]-prices[i]+helper(prices, n,j+2);
-
-            take=Math.max(take, profit);
+            int p=prices[j]-prices[i]+helper(prices, n,j+2);
+            take=Math.max(take,p);
         }
 
         return dp[i]=Math.max(take,nt);
