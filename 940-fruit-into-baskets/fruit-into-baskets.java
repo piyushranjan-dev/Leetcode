@@ -7,6 +7,7 @@ class Solution {
         HashMap<Integer,Integer> map=new HashMap<>();
         while(r<n){
             map.put(fruits[r],map.getOrDefault(fruits[r],0)+1);
+            if(map.size()>2){
                while(map.size()>2){
                 map.put(fruits[l],map.getOrDefault(fruits[l],0)-1);
                 if(map.get(fruits[l])==0){
@@ -14,7 +15,7 @@ class Solution {
                 }
                 l++;
                }
-            
+            }
             if(map.size()<=2){
                 max=Math.max(max,r-l+1);
             }
