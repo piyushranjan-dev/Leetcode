@@ -5,7 +5,6 @@ class Solution {
             map.put(arr[i],map.getOrDefault(arr[i],0)+1);
         }
         int c=0;
-        String s="";
         for(String key:arr) {
             if(map.get(key)==1){
                 c++;
@@ -14,6 +13,6 @@ class Solution {
                 }
             }
         }
-        return s;
+        return "";
     }
 }
